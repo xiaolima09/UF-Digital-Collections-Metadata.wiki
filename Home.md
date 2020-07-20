@@ -11,8 +11,9 @@ Welcome to the UFDC-Metadata-Improvement wiki!
 
 `SELECT * FROM metsy_genre mg WHERE "text" = 'Corporation reports'`
 
-### Notes
+# Notes
 Escaping single quotes ' by doubling them up -> '' is the standard way
+
 For instance
 `SELECT * FROM metsy_genre mg WHERE "text" = 'Children''s literature'` 
 
