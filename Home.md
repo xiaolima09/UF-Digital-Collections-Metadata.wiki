@@ -7,7 +7,7 @@ Welcome to the UFDC-Metadata-Improvement wiki!
 
 `select count(genre) as count, mg.text  from metsy_genre mg group by mg.text order by count desc`
 
-### Find all records/items whose Genre is “Corporation reports”
+### Find all records/items where Genre is “Corporation reports”
 
 `SELECT * FROM metsy_genre mg WHERE "text" = 'Corporation reports'`
 
