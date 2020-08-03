@@ -11,8 +11,20 @@ Welcome to the UFDC-Metadata-Improvement wiki!
 
 `SELECT * FROM metsy_genre mg WHERE "text" = 'Corporation reports'`
 
+###Find all records/items where Genre holds “art”
+
+`SELECT * FROM metsy_genre mg WHERE "text" like 'art%'`
+
 ### All Rights Statement and their counts across UFDC, lower Count first
 `select count(item_rights) as count, mg.text  from metsy_item_rights mg group by mg.text order by count asc` 
+
+### All Topic Subjects of An Aggregation, order by BibID
+`SELECT msa .item, ms.text,msa.text FROM metsy_smd_agg msa, metsy_subtopic ms WHERE msa.item=ms.item and msa.text = 'HNCCOLL'order by item asc`
+
+### Return Bibid, Genre from Genre Table Where Genre are from a list of values
+`SELECT item,text `
+`FROM metsy_genre mg `
+`WHERE text IN ('newspaper','clippings','book')`
 
 # Notes
 Escaping single quotes ' by doubling them up -> '' is the standard way
