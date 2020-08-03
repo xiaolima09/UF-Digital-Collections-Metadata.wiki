@@ -4,16 +4,13 @@ Welcome to the UFDC-Metadata-Improvement wiki!
 (accessed via DBeaver)
 
 ### All Genre Terms and their counts across UFDC, higher count first
-
 `select count(genre) as count, mg.text  from metsy_genre mg group by mg.text order by count desc`
 
 ### Find all records/items where Genre is “Corporation reports”
-
 `SELECT * FROM metsy_genre mg WHERE "text" = 'Corporation reports'`
 
-###Find all records/items where Genre holds “art”
-
-`SELECT * FROM metsy_genre mg WHERE "text" like 'art%'`
+### Find all records/items where Genre holds “art”
+``SELECT * FROM metsy_genre mg WHERE "text" like 'art%'``
 
 ### All Rights Statement and their counts across UFDC, lower Count first
 `select count(item_rights) as count, mg.text  from metsy_item_rights mg group by mg.text order by count asc` 
