@@ -1,4 +1,4 @@
-Welcome to the UFDC-Metadata-Improvement wiki!
+ufdcstaff, a PostgreSQL database has been retired in 2021 and here below lists the common queries used. 
 
 # Common Queries in ufdcstaff
 (accessed via DBeaver)
